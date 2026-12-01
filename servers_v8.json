@@ -298,7 +298,7 @@
   },
   {
     "name": "pvp",
-    "address": ["mindustry.cc"]
+    "address": ["mindustry.cc", "mindustry.cc:6568", "mindustry.cc:6666"]
   },
   {
     "name": "Directory",
