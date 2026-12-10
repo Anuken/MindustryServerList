@@ -28,16 +28,12 @@
     "address": ["play.simpfun.cn:24160"]
   },
   {
-      "name": "BE4HOCTb",
-      "address": ["play.ve4ka.space"]
+    "name": "BE4HOCTb",
+    "address": ["play.ve4ka.space"]
   },
   {
     "name": "RawHex",
     "address": ["178.253.45.82:6567", "178.253.45.82:6568"]
-  },
-  {
-    "name": "LakeIsland",
-    "address": ["13.143.134.145:6567"]
   },
   {
     "name": "Esco",
@@ -69,7 +65,7 @@
   },
   {
     "name": "copper",
-    "address": ["87.121.218.27:1001", "87.121.218.27:1002", "87.121.218.27:1003"]
+    "address": ["31.77.13.159:1001", "31.77.13.159:1002", "31.77.13.159:1003"]
   },
   {
     "name": "homecloud",
@@ -111,10 +107,10 @@
   {
     "name": "Lookie Me Uk",
     "address": [
-        "lookie.me.uk:6570",
-        "lookie.me.uk:6572",
-        "lookie.me.uk:6571",
-        "lookie.me.uk:6567"
+      "lookie.me.uk:6570",
+      "lookie.me.uk:6572",
+      "lookie.me.uk:6571",
+      "lookie.me.uk:6567"
     ]
   },
   {
@@ -262,7 +258,7 @@
   },
   {
     "name": "Power line",
-    "address": ["36.137.144.100"]
+    "address": ["159.75.21.151"]
   },
   {
     "name": "ThePullerCell's Server Network",
@@ -302,7 +298,7 @@
   },
   {
     "name": "pvp",
-    "address": ["mindustry.cc"]
+    "address": ["mindustry.cc", "mindustry.cc:6568", "mindustry.cc:6666"]
   },
   {
     "name": "Directory",
@@ -401,11 +397,11 @@
   },
   {
     "name": "OC server",
-    "address": ["node1.swdhst.com:2027","node1.swdhst.com:2047","node1.swdhst.com:2077","node1.swdhst.com:2054"]
+    "address": ["node1.swdhst.com:2027", "node1.swdhst.com:2047", "node1.swdhst.com:2077", "node1.swdhst.com:2054"]
   },
   {
     "name": "Mindustry Türkiye",
-    "address": ["31.223.16.93:6567","31.223.16.93:6568","31.223.16.93:6569"]
+    "address": ["31.223.16.93:6567", "31.223.16.93:6568", "31.223.16.93:6569"]
   },
   {
     "name": "StarLegends",
