@@ -504,5 +504,9 @@
   {
     "name": "Mlogent (Chinese Co-op)",
     "address": ["mlogent.top:6567"]
+  },
+  {
+    "name": "Copper Foundry",
+    "address": ["15.204.51.206:30657"]
   }
 ]
