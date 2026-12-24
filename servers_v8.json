@@ -29,7 +29,10 @@
   },
   {
     "name": "BE4HOCTb",
-    "address": ["play.ve4ka.space"]
+    "address": [
+      "95.154.100.34:6567",
+      "95.154.100.34:6568"
+    ]
   },
   {
     "name": "RawHex",
