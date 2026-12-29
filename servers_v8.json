@@ -507,5 +507,8 @@
   {
     "name": "Copper Foundry",
     "address": ["15.204.51.206:30657"]
+  },
+  { "name": "ZaYuFactory",
+    "address": ["zayufactory.axenthost.me:50902"]
   }
 ]
