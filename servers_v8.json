@@ -507,5 +507,9 @@
   {
     "name": "Copper Foundry",
     "address": ["15.204.51.206:30657"]
+  },
+  {
+    "name": "TeamKit (French)",
+    "address": ["51.254.47.151:6567"]
   }
 ]
