@@ -508,6 +508,9 @@
     "name": "Copper Foundry",
     "address": ["15.204.51.206:30657"]
   },
+  { "name": "ZaYuFactory",
+    "address": ["zayufactory.axenthost.me:50902"]
+  },
   {
     "name": "TeamKit (French)",
     "address": ["51.254.47.151:6567"]
