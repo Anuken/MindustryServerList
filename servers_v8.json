@@ -514,5 +514,9 @@
   {
     "name": "TeamKit (French)",
     "address": ["51.254.47.151:6567"]
+  },
+  {
+    "name": "TMNG (Persian)",
+    "address": ["45.82.138.245:6567"]
   }
 ]
