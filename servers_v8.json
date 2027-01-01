@@ -514,5 +514,9 @@
   {
     "name": "TeamKit (French)",
     "address": ["51.254.47.151:6567"]
+  },
+  {
+    "name": "Aether Works",
+    "address": ["110.42.36.185:6567"]
   }
 ]
